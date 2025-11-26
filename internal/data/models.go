@@ -10,11 +10,11 @@ var (
 )
 
 type Models struct {
-	Balances BalanceModel
+	Ledger LedgerModel
 }
 
 func NewModels(db *sql.DB) Models {
 	return Models{
-		Balances: BalanceModel{DB: db},
+		Ledger: LedgerModel{DB: db},
 	}
 }
